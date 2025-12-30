@@ -1,7 +1,14 @@
 # Decision Tree and Naive Bayes Documentation
 
-These classes are used in both for Congressional Voting as well as the Mushroom Classification.
+## Overview
 
+This repository implements Decision Trees and Naive Bayes classifiers from scratch
+and applies them to two categorical datasets:
+- Congressional Voting Records
+- Mushroom Classification
+
+The goal is to demonstrate an understanding of probabilistic and tree based
+classification.
 
 ## Decision_Tree.py 
 A tree node
@@ -34,5 +41,3 @@ Implements Lapalce smoothing and returns the likelihood of a word appears in a c
 
 ### classify(priors, words):
 Returns the class with the highest score
-
-
